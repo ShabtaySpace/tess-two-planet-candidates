@@ -1,0 +1,28 @@
+Statement of Ori Shabtay, 30 December 2026
+
+I, Ori Shabtay, hold the results named below on this date. They describe two transiting planet
+candidates found in public TESS images. Neither is a confirmed planet, because no mass is measured.
+
+1. TIC 249236416 (Gaia DR4 4214863686344381056): a dip of 1.47 +- 0.08 % every
+   10.171534 +- 0.000021 days, mid-transit BJD 2459916.4062 +- 0.0021, radius 0.95 +- 0.05 Jupiter
+   if it is a planet. The star is listed by Gaia as Gaia-TROI-01058 with 0.8594 days.
+   I found no earlier report of the period of 10.17 days.
+2. TIC 189531638 (Gaia DR4 5633973485684009344): a dip of 0.188 +- 0.017 % every
+   2.896139 +- 0.000004 days, mid-transit BJD 2459954.7739 +- 0.0014, radius 1.61 +- 0.09 Earth.
+   The signal was first reported, and rejected, by github.com/eumemic/exoplanets on 8 October 2026.
+   My claim is the new judgement of it, not its first report.
+
+The work was done with AI agents (Claude, Anthropic) under my direction.
+
+SHA-256 of the files that belong to this statement:
+16a26169719cfe9412c1c27cfdcdc6730fe040e4a62500aa8ddca51ed0ca95c8  ATLAS-TEST.md
+885a8bf2e4619c3fff20b790302eede50c05139c286c870015a8210ab52218f7  DEEP-TESTS.md
+5d3b9b50dda7a313b099f53314c051c2c931d96093ef74858a79d6eb241433ab  HARD-TESTS-2026-12-29.md
+2aec0639309407c9d2ef8636d8100e244d67441b62162ed6df04b6153dcbb342  NEXT-DATA-TEST.md
+7a9a1ca9f909ac7fc2b008f683675f14b71df4c89e298e9623c9cbb0b60180ca  PROFILE.md
+3c035d7d31d1d366f009d65f3e9aa6cdaa72df6f4c85a6a30d791c1188a5af2f  fit-TIC189531638.json
+4b40ba7aedd5e666b4b8f7054e205128f246649cee82a3442db9bf279639120a  fit-TIC249236416.json
+fbde7ce4895741af734e3355f4ae9a6dee9e6802aa9e049e7e4ff148782df3a8  joint-period-TIC249236416.json
+8565d5e43d47ff9fe5fa807c424fc13293b3966c854523d2f402dec2355ff328  paper.pdf
+ff035b753f7b8792327a0c8e4cb4d1ccd1a12dee9a7eef904363bd2b7f819c88  paper.tex
+35f5ad51dd69f138e7ef54ad908f1ae5a94f0db24f9eba600a3291fd317616b6  program-and-tests.bundle
