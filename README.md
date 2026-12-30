@@ -2,6 +2,8 @@
 
 **Ori Shabtay**, independent researcher. Data release 1.0, 30 December 2026.
 
+Archived on Zenodo: [doi.org/10.5281/zenodo.25792630](https://doi.org/10.5281/zenodo.25792630)
+
 These are the results of an independent search of public TESS images. **Both objects are candidates. Neither is a confirmed or validated planet, because no mass has been measured.** Nothing here has been peer reviewed. A paper with the full account is in preparation.
 
 ![Transits of both candidates](figures/fig1-transits.png)
@@ -70,6 +72,10 @@ The false-positive probabilities presume that the dip is real, and they do not c
 | `figures/` | 1 transits; 2 period search with TLS; 3 depth and time in every sector of TIC 189531638; 4 TESS images with Gaia neighbours; 5 comparison with known planets; 6 light curve of TIC 249236416 |
 | `prediction-TESS-sectors-112-113.md` | A test of TIC 189531638 on data that were not public when it was written on 29 December 2026. SHA-256 `2aec0639309407c9d2ef8636d8100e244d67441b62162ed6df04b6153dcbb342` |
 | `date-stamp/` | Statement of 30 December 2026 with its OpenTimestamps proof. The files that it names include a draft of the paper, which is not published here |
+
+## How to cite
+
+Shabtay, O. (2026). Two transiting planet candidates from TESS images: TIC 249236416 (10.17 days) and TIC 189531638 (2.90 days) (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25792630
 
 ## Use of AI tools
 
