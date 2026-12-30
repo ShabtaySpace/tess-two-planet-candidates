@@ -71,7 +71,8 @@ The false-positive probabilities presume that the dip is real, and they do not c
 | `fits/` | Results of the transit fits. Three numbers are the 16th, 50th and 84th percentile |
 | `figures/` | 1 transits; 2 period search with TLS; 3 depth and time in every sector of TIC 189531638; 4 TESS images with Gaia neighbours; 5 comparison with known planets; 6 light curve of TIC 249236416 |
 | `prediction-TESS-sectors-112-113.md` | A test of TIC 189531638 on data that were not public when it was written on 29 December 2026. SHA-256 `2aec0639309407c9d2ef8636d8100e244d67441b62162ed6df04b6153dcbb342` |
-| `date-stamp/` | Statement of 30 December 2026 with its OpenTimestamps proof. The files that it names include a draft of the paper, which is not published here |
+| `prediction-TESS-sector-112.md` | A second, separate test of TIC 189531638, with other photometry, on sector 112 alone. It was added here on 30 December 2026, before the images were public. The two rules stand separately, and we will report both results, also if they disagree. SHA-256 `809b039e128c0fbbb3a777fb7c90432733c95dfdca266849f73e3f5fe04392f1` |
+| `date-stamp/` | Statement of 30 December 2026 with its OpenTimestamps proof. The files that it names include a draft of the paper, which is not published here. Also a proof for `prediction-TESS-sector-112.md` |
 
 ## How to cite
 
