@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use these results, please cite them as below."
-title: "Two transiting planet candidates from TESS images: TIC 249236416 (10.17 days) and TIC 189531638 (2.90 days)"
+title: "Two transiting planet candidates from TESS images: TIC 249236416.01 (10.17 days) and TIC 189531638.01 (2.90 days)"
 type: dataset
 authors:
   - family-names: Shabtay
     given-names: Ori
-version: "1.0"
+version: "1.1"
 license: CC-BY-4.0
-doi: 10.5281/zenodo.25792630
-date-released: 2026-12-30
+doi: 10.5281/zenodo.25792629
+date-released: 2026-12-31

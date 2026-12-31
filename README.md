@@ -1,10 +1,12 @@
 # Two transiting planet candidates from TESS images
 
-**Ori Shabtay**, independent researcher. Data release 1.0, 30 December 2026.
+**Ori Shabtay**, independent researcher. Data release 1.1, 31 December 2026. First released on 30 December 2026.
 
-Archived on Zenodo: [doi.org/10.5281/zenodo.25792630](https://doi.org/10.5281/zenodo.25792630)
+Archived on Zenodo: [doi.org/10.5281/zenodo.25792629](https://doi.org/10.5281/zenodo.25792629), which always leads to the newest version.
 
 These are the results of an independent search of public TESS images. **Both objects are candidates. Neither is a confirmed or validated planet, because no mass has been measured.** Nothing here has been peer reviewed. A paper with the full account is in preparation.
+
+**Names:** TIC 249236416 and TIC 189531638 are the stars. TIC 249236416.01 and TIC 189531638.01 are the candidates that orbit them. The ending .01 is our own label, not an official number.
 
 ![Transits of both candidates](figures/fig1-transits.png)
 
@@ -12,10 +14,11 @@ These are the results of an independent search of public TESS images. **Both obj
 
 ## Results
 
-| | TIC 249236416 | TIC 189531638 |
+| | TIC 249236416.01 | TIC 189531638.01 |
 |---|---|---|
 | Kind | Warm Jupiter candidate of an orange dwarf | Hot super-Earth candidate of a red dwarf |
-| Gaia DR4 | 4214863686344381056 | 5633973485684009344 |
+| Star | TIC 249236416 | TIC 189531638 |
+| Star in Gaia DR4 | 4214863686344381056 | 5633973485684009344 |
 | Period (days) | 10.171534 ± 0.000021 | 2.896139 ± 0.000004 |
 | Mid-transit (BJD, TDB) | 2459916.4062 ± 0.0021 | 2459954.7739 ± 0.0014 |
 | Radius | 0.95 ± 0.05 Jupiter | 1.61 ± 0.09 Earth |
@@ -28,8 +31,8 @@ All values are in `candidates.csv`. Errors are 68 % ranges.
 
 ## What is new, and what is not
 
-- **TIC 249236416:** to our knowledge, no earlier public report gives the period of 10.17 days. The star itself was listed before, as Gaia-TROI-01058 with a period of 0.8594 days ([Binnenfeld et al. 2026](https://arxiv.org/abs/2612.03385)), and a TESS study of the Gaia candidates lists it as not seen by TESS ([Daniel 2026](https://doi.org/10.5281/zenodo.25209740)). That Gaia's list contains wrong periods is known. Two related records have restricted files that we could not read: [Cao et al. 2026](https://zenodo.org/records/25667656) and [Mitra & Cao 2026](https://zenodo.org/records/25738433).
-- **TIC 189531638:** the signal is **not** new. [eumemic/exoplanets](https://github.com/eumemic/exoplanets) reported it on 8 October 2026 and rejected it, because its transits seemed uneven. In our tests the depth is constant, and we propose that it be considered a candidate.
+- **TIC 249236416.01:** to our knowledge, no earlier public report gives the period of 10.17 days. The star itself was listed before, as Gaia-TROI-01058 with a period of 0.8594 days ([Binnenfeld et al. 2026](https://arxiv.org/abs/2612.03385)), and a TESS study of the Gaia candidates lists it as not seen by TESS ([Daniel 2026](https://doi.org/10.5281/zenodo.25209740)). That Gaia's list contains wrong periods is known. Two related records have restricted files that we could not read: [Cao et al. 2026](https://zenodo.org/records/25667656) and [Mitra & Cao 2026](https://zenodo.org/records/25738433).
+- **TIC 189531638.01:** the signal is **not** new. [eumemic/exoplanets](https://github.com/eumemic/exoplanets) reported it on 8 October 2026 and rejected it, because its transits seemed uneven. In our tests the depth is constant, and we propose that it be considered a candidate.
 - The searches for earlier reports were last repeated on 30 December 2026.
 
 ## How it was done
@@ -41,7 +44,7 @@ All values are in `candidates.csv`. Errors are 68 % ranges.
 
 ## Tests
 
-| Test | TIC 249236416 | TIC 189531638 |
+| Test | TIC 249236416.01 | TIC 189531638.01 |
 |---|---|---|
 | Signal at the fixed period and time | 11.4 times its error | 9.8 times its error |
 | Strongest signal at any other phase | 3.6 | 3.6 |
@@ -57,8 +60,8 @@ The false-positive probabilities presume that the dip is real, and they do not c
 
 ## Main doubts
 
-- **TIC 249236416** can be a brown dwarf or a very small star. Gaia's velocities only limit it to less than about 110 Jupiter masses. It rests on four TESS transits and three Gaia visits. Spectra would decide.
-- **TIC 189531638** has a background giant star 5.7 arcseconds away. The giant itself cannot be the host, but a faint eclipsing pair near the line of sight is not excluded. A blind search of the older half of the data alone does not find the signal. A sharper ground-based telescope would decide.
+- **TIC 249236416.01** can be a brown dwarf or a very small star. Gaia's velocities only limit it to less than about 110 Jupiter masses. It rests on four TESS transits and three Gaia visits. Spectra would decide.
+- **TIC 189531638.01:** a background giant star lies 5.7 arcseconds from the red dwarf. The giant itself cannot be the host, but a faint eclipsing pair near the line of sight is not excluded. A blind search of the older half of the data alone does not find the signal. A sharper ground-based telescope would decide.
 - Neither star has a spectrum or a high-resolution image.
 
 ## Files
@@ -72,11 +75,18 @@ The false-positive probabilities presume that the dip is real, and they do not c
 | `figures/` | 1 transits; 2 period search with TLS; 3 depth and time in every sector of TIC 189531638; 4 TESS images with Gaia neighbours; 5 comparison with known planets; 6 light curve of TIC 249236416 |
 | `prediction-TESS-sectors-112-113.md` | A test of TIC 189531638 on data that were not public when it was written on 29 December 2026. SHA-256 `2aec0639309407c9d2ef8636d8100e244d67441b62162ed6df04b6153dcbb342` |
 | `prediction-TESS-sector-112.md` | A second, separate test of TIC 189531638, with other photometry, on sector 112 alone. It was added here on 30 December 2026, before the images were public. The two rules stand separately, and we will report both results, also if they disagree. SHA-256 `809b039e128c0fbbb3a777fb7c90432733c95dfdca266849f73e3f5fe04392f1` |
-| `date-stamp/` | Statement of 30 December 2026 with its OpenTimestamps proof. The files that it names include a draft of the paper, which is not published here. Also a proof for `prediction-TESS-sector-112.md` |
+| `date-stamp/` | Statement of 30 December 2026 with its OpenTimestamps proof. The files that it names include a draft of the paper, which is not published here. Also a proof for `prediction-TESS-sector-112.md`. The statement is in Bitcoin block 982296 and the prediction in block 982311 |
+
+## Changes in version 1.1
+
+- The candidates are now called TIC 249236416.01 and TIC 189531638.01, on the ID cards, in the title, the tables and figure 5. No measured value has changed.
+- The date stamps are now confirmed in Bitcoin.
+- `prediction-TESS-sector-112.md` and its date stamp are new in the Zenodo record. They have been on GitHub since 30 December 2026.
+- Version 1.0 stays available: [doi.org/10.5281/zenodo.25792630](https://doi.org/10.5281/zenodo.25792630).
 
 ## How to cite
 
-Shabtay, O. (2026). Two transiting planet candidates from TESS images: TIC 249236416 (10.17 days) and TIC 189531638 (2.90 days) (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25792630
+Shabtay, O. (2026). Two transiting planet candidates from TESS images: TIC 249236416.01 (10.17 days) and TIC 189531638.01 (2.90 days) (Version 1.1) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25792629
 
 ## Use of AI tools
 
